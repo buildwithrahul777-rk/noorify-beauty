@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NOORIFY™ — Natural Care, Beautiful You | Haircare, Skincare &amp; Beauty</title>
+  <meta name="description" content="Pure • Natural • Luxurious. Explore Noorify 36 Herbs Hair Oil, Organic Shampoo, Glutathione Gold Face Wash, Radiance Cream & HD Powder.">
+  <meta name="theme-color" content="#32091C">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══ Luxury Preloader ═══ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-petal">✦</div>
+    <div class="loader-mark">NOORIFY<span>™</span></div>
+    <div class="loader-sub">Natural Care · Beautiful You</div>
+    <div class="loader-bar"><i id="loadbar"></i></div>
+  </div>
+
+  <!-- ═══ Adaptive Header ═══ -->
+  <header id="brandnav" class="top-nav">
+    <a class="nav-brand" href="#track" aria-label="Noorify Home">
+      <span class="brand-monogram">N</span>
+      <span class="brand-text">
+        <b>NOORIFY<sup>™</sup></b>
+        <span>Pure · Natural · Luxurious</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#range">Full Kit</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="bag-btn" id="bagToggle" type="button" aria-label="Open shopping bag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 7h12l1.5 13h-15L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg>
+        <span class="bag-label">Bag</span>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ Film Progress Rail (Desktop) ═══ -->
+  <aside id="filmRail" class="film-rail" aria-hidden="true">
+    <span class="rail-num" id="railNum">01</span>
+    <div class="rail-bar"><i id="railFill"></i></div>
+    <ol class="rail-dots">
+      <li class="active" data-goto="0.00"></li>
+      <li data-goto="0.20"></li>
+      <li data-goto="0.39"></li>
+      <li data-goto="0.58"></li>
+      <li data-goto="0.77"></li>
+      <li data-goto="0.95"></li>
+    </ol>
+    <span class="rail-total">06</span>
+  </aside>
+
+  <main>
+    <!-- ══════════════════════════════════════════════════════════════
+         ACT I · 6-CHAPTER 3D PERSPECTIVE SCROLL FILM
+         ══════════════════════════════════════════════════════════════ -->
+    <section id="track" aria-label="Noorify luxury beauty introduction">
+      <div id="stage">
+        <div class="camera-rig">
+          <div class="film-layer" data-layer="0" data-start="-0.10" data-end="0.22">
+            <img src="assets/hero.jpg" alt="Noorify botanical rose and gold beauty bottles on marble with cherry blossoms" fetchpriority="high" decoding="sync">
+            <div class="scrim scrim-hero"></div>
+          </div>
+          <div class="film-layer" data-layer="1" data-start="0.14" data-end="0.41">
+            <img src="assets/hair-oil.jpg" alt="Golden 36-herb Ayurvedic hair oil surrounded by amla, almonds, hibiscus and coconut" decoding="async">
+            <div class="scrim scrim-blush-left"></div>
+          </div>
+          <div class="film-layer" data-layer="2" data-start="0.33" data-end="0.59">
+            <img src="assets/gold-wash.jpg" alt="24K liquid gold cleansing gel with glowing flakes and saffron strands" decoding="async">
+            <div class="scrim scrim-gold-right"></div>
+          </div>
+          <div class="film-layer" data-layer="3" data-start="0.51" data-end="0.77">
+            <img src="assets/radiance.jpg" alt="Whipped velvet blush radiance cream in frosted glass beside saffron petals and aloe vera" decoding="async">
+            <div class="scrim scrim-blush-left"></div>
+          </div>
+          <div class="film-layer" data-layer="4" data-start="0.69" data-end="0.92">
+            <img src="assets/poster.jpg" alt="Complete Noorify 5-product range lineup" decoding="async">
+            <div class="scrim scrim-plum-center"></div>
+          </div>
+          <div class="film-layer" data-layer="5" data-start="0.83" data-end="1.20">
+            <img src="assets/glow-portrait.jpg" alt="Radiant Indian woman with glossy dark hair and dewy glowing skin" decoding="async">
+            <div class="scrim scrim-final-left"></div>
+          </div>
+        </div>
+
+        <canvas id="petalCanvas" aria-hidden="true"></canvas>
+        <div class="film-exit-fade" aria-hidden="true"></div>
+        <div class="mobile-progress" aria-hidden="true"><i id="mobileBar"></i></div>
+
+        <!-- Chapter 0 · Opening Hero -->
+        <div class="caption cap-center is-light" data-in="-0.08" data-hold="0.03" data-out="0.16">
+          <p class="cap-eyebrow">Skincare · Haircare · Makeup All in One</p>
+          <h1>NOORIFY<sup>™</sup><br><em>Real Beauty Feels Light.</em></h1>
+          <p class="cap-tagline">Pure, gentle, botanical-rich care crafted for stronger hair, luminous skin, and effortless everyday glow.</p>
+          <div class="hero-pills">
+            <span>100% Natural &amp; Safe</span>
+            <span>No Paraben · No Sulfate</span>
+            <span>All Skin &amp; Hair Types</span>
+          </div>
+        </div>
+
+        <!-- Chapter 1 · 36 Herbs Haircare -->
+        <div class="caption cap-left is-ink" data-in="0.18" data-hold="0.26" data-out="0.35">
+          <p class="cap-eyebrow eyebrow-berry">01 · 36 Herbs Haircare</p>
+          <h2>Stronger roots.<br><em>Silk &amp; shine.</em></h2>
+          <p class="cap-copy">6 pure natural oils infused with 36 traditional herbs to help reduce hair fall, nourish the scalp, and boost healthy volume.</p>
+        </div>
+
+        <!-- Chapter 2 · Glutathione Gold -->
+        <div class="caption cap-right is-light" data-in="0.37" data-hold="0.45" data-out="0.53">
+          <p class="cap-eyebrow">02 · Deep Cleansing Glow</p>
+          <h2>Glutathione<br><em>Gold Face Wash.</em></h2>
+          <p class="cap-copy">Gentle deep cleansing infused with brightening actives to sweep away dullness and reveal fresh, radiant skin.</p>
+        </div>
+
+        <!-- Chapter 3 · Radiance Cream -->
+        <div class="caption cap-left is-ink" data-in="0.55" data-hold="0.63" data-out="0.71">
+          <p class="cap-eyebrow eyebrow-berry">03 · Brighten &amp; Hydrate</p>
+          <h2>Soft, even-toned<br><em>daily radiance.</em></h2>
+          <p class="cap-copy">Lightweight whipped care powered by Saffron, Niacinamide, Alpha Arbutin, Kojic Acid, Aloe Vera &amp; Vitamin E.</p>
+        </div>
+
+        <!-- Chapter 4 · Complete Range -->
+        <div class="caption cap-center is-light" data-in="0.73" data-hold="0.80" data-out="0.86">
+          <p class="cap-eyebrow">04 · The Complete Collection</p>
+          <h2>Five essentials.<br><em>One pure ritual.</em></h2>
+          <p class="cap-copy">36 Herbs Hair Oil · Organic Shampoo · Glutathione Gold Face Wash · Radiance Cream · HD Powder.</p>
+        </div>
+
+        <!-- Chapter 5 · Closing Film Card -->
+        <div class="caption cap-left is-light" data-in="0.87" data-hold="0.95" data-out="1.15">
+          <p class="cap-eyebrow">05 · Beauty From Nature</p>
+          <h2>Healthy hair.<br><em>Happier you.</em></h2>
+          <p class="cap-copy">Add your favorites to the bag and order directly on WhatsApp — zero checkout hassle.</p>
+          <div class="finale-btns">
+            <a href="#shop" class="btn-gold">Shop Collection</a>
+            <button type="button" class="btn-glass" id="addFullKitHero">Order Full 5-Piece Kit</button>
+          </div>
+        </div>
+
+        <div id="scroll-cue" aria-hidden="true"><span>Scroll</span><i class="cue-line"></i></div>
+      </div>
+    </section>
+
+    <!-- ═══ Clean Promise Marquee ═══ -->
+    <div class="promise-strip" aria-label="Safety promises">
+      <div class="promise-track">
+        <span>✦ 100% Natural &amp; Safe</span>
+        <span>✦ No Paraben</span>
+        <span>✦ No Sulfate</span>
+        <span>✦ No Harsh Chemicals</span>
+        <span>✦ Gentle &amp; Safe</span>
+        <span>✦ For All Skin &amp; Hair Types</span>
+        <span>✦ 100% Natural &amp; Safe</span>
+        <span>✦ No Paraben</span>
+        <span>✦ No Sulfate</span>
+        <span>✦ No Harsh Chemicals</span>
+        <span>✦ Gentle &amp; Safe</span>
+        <span>✦ For All Skin &amp; Hair Types</span>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         ACT II · LUXURY D2C STOREFRONT
+         ══════════════════════════════════════════════════════════════ -->
+
+    <!-- 1. Manifesto -->
+    <section class="sec sec-manifesto">
+      <div class="wrap" data-reveal>
+        <p class="kicker">Pure · Natural · Luxurious</p>
+        <h2 class="manifesto-h">Your skin, your hair,<br><em>our gentle care.</em></h2>
+        <p class="manifesto-p">Thoughtful everyday essentials crafted without harsh sulfates or parabens — so natural confidence feels effortless from morning to night.</p>
+      </div>
+    </section>
+
+    <!-- 2. Shop All 5 Products (3D-Tilt + Add to Bag) -->
+    <section class="sec sec-blush" id="shop">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <p class="kicker">Shop The Range · 5 Essentials</p>
+          <h2>Curated for <em>daily glow.</em></h2>
+          <p class="lead">Filter by routine, inspect benefits, and add items to your Bag to confirm exact pricing &amp; combo offers directly on WhatsApp.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" data-reveal>
+          <button class="tab active" data-cat="all" type="button">All (5)</button>
+          <button class="tab" data-cat="hair" type="button">Haircare (2)</button>
+          <button class="tab" data-cat="skin" type="button">Skincare (2)</button>
+          <button class="tab" data-cat="makeup" type="button">Makeup (1)</button>
+        </div>
+
+        <div class="prod-grid" id="prodGrid"></div>
+
+        <!-- Complete Kit Callout -->
+        <div class="kit-banner" data-reveal>
+          <div class="kit-media">
+            <img src="assets/poster.jpg" alt="Complete 5-piece Noorify beauty kit poster" loading="lazy">
+          </div>
+          <div class="kit-copy">
+            <p class="kicker kicker-gold">Complete Routine Bundle</p>
+            <h3>The Full 5-Piece<br><em>Noorify Ritual Kit.</em></h3>
+            <p>All 5 full-range essentials together — 36 Herbs Hair Oil (100 ml), Organic Shampoo (100 ml), Glutathione Gold Face Wash (100 ml), Radiance Cream (15 gm), and HD Powder (15 gm).</p>
+            <div class="kit-btns">
+              <button type="button" class="btn-gold" id="addKitBtn">Add Full Kit to Bag</button>
+              <a href="https://wa.me/919316638373?text=Hello%20Noorify%20Team%2C%20please%20share%20the%20offer%20price%20for%20the%20complete%205-product%20kit." target="_blank" rel="noopener" class="btn-outline-w">Ask Combo Price</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 5-Step Daily Ritual -->
+    <section class="sec" id="ritual">
+      <div class="wrap">
+        <div class="sec-head center" data-reveal>
+          <p class="kicker">The Noorify Ritual</p>
+          <h2>Five calm steps to <em>radiance.</em></h2>
+        </div>
+
+        <ol class="ritual-grid">
+          <li class="r-step" data-reveal><span class="r-num">01</span><h3>Cleanse</h3><p>Glutathione Gold Face Wash &amp; Organic Shampoo refresh gently without stripping natural softness.</p></li>
+          <li class="r-step" data-reveal><span class="r-num">02</span><h3>Nourish</h3><p>Massage 36 Herbs Hair Oil into the scalp using 6 pure cold-feel botanical oils.</p></li>
+          <li class="r-step" data-reveal><span class="r-num">03</span><h3>Strengthen</h3><p>Herbal extracts support stronger roots, fuller volume, and smoother strands.</p></li>
+          <li class="r-step" data-reveal><span class="r-num">04</span><h3>Repair</h3><p>Radiance Cream hydrates deeply, softens uneven tone, and helps fade dull spots.</p></li>
+          <li class="r-step" data-reveal><span class="r-num">05</span><h3>Glow</h3><p>Finish with feather-light HD Powder for oil-free, pore-minimized confidence all day.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Botanical Ingredients Showcase -->
+    <section class="sec sec-plum" id="ingredients">
+      <div class="wrap">
+        <div class="sec-head center" data-reveal>
+          <p class="kicker kicker-gold">What Goes Inside</p>
+          <h2 class="light-h">Honest botanicals.<br><em>Zero harshness.</em></h2>
+        </div>
+
+        <div class="ing-switch" role="tablist" data-reveal>
+          <button class="ing-tab active" data-ing="oils" type="button">6 Natural Hair Oils</button>
+          <button class="ing-tab" data-ing="skin" type="button">6 Skin Actives</button>
+        </div>
+
+        <div class="ing-grid" id="ingOils" data-reveal>
+          <div class="ing-card"><span class="ing-ico">🥥</span><h3>Coconut Oil</h3><p>Deeply softens and conditions dry strands.</p></div>
+          <div class="ing-card"><span class="ing-ico">🌾</span><h3>Sesame Oil</h3><p>Helps nourish scalp &amp; maintain natural shine.</p></div>
+          <div class="ing-card"><span class="ing-ico">💧</span><h3>Castor Oil</h3><p>Supports thicker, fuller-looking hair.</p></div>
+          <div class="ing-card"><span class="ing-ico">🌰</span><h3>Almond Oil</h3><p>Adds silky lustre and smooth manageability.</p></div>
+          <div class="ing-card"><span class="ing-ico">🫒</span><h3>Olive Oil</h3><p>Locks in lasting moisture without heaviness.</p></div>
+          <div class="ing-card"><span class="ing-ico">🌻</span><h3>Mustard Oil</h3><p>Traditional warmth to revitalize dull roots.</p></div>
+        </div>
+
+        <div class="ing-grid" id="ingSkin" hidden>
+          <div class="ing-card"><span class="ing-ico">🌿</span><h3>Aloe Vera</h3><p>Calms, cools &amp; hydrates sensitive skin.</p></div>
+          <div class="ing-card"><span class="ing-ico">🌸</span><h3>Saffron</h3><p>Timeless botanical radiance for bright tone.</p></div>
+          <div class="ing-card"><span class="ing-ico">✨</span><h3>Niacinamide</h3><p>Refines pores &amp; balances excess oil.</p></div>
+          <div class="ing-card"><span class="ing-ico">🫐</span><h3>Alpha Arbutin</h3><p>Helps reduce dark spots gently &amp; evenly.</p></div>
+          <div class="ing-card"><span class="ing-ico">☀️</span><h3>Kojic Acid</h3><p>Supports visibly clearer, brighter complexion.</p></div>
+          <div class="ing-card"><span class="ing-ico">💫</span><h3>Vitamin E</h3><p>Antioxidant nourishment for velvety softness.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Editorial Gallery / Brand Showcase -->
+    <section class="sec" id="range">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <p class="kicker">Visual Story</p>
+          <h2>Beauty from nature,<br><em>confidence for you.</em></h2>
+        </div>
+
+        <div class="gallery">
+          <button class="g-item g1" type="button" data-full="assets/glow-portrait.jpg" data-cap="Healthy glossy hair & soft luminous skin — Noorify™" data-reveal>
+            <img src="assets/glow-portrait.jpg" alt="Radiant skin and glossy dark hair" loading="lazy"><span>Everyday Glow</span>
+          </button>
+          <button class="g-item g2" type="button" data-full="assets/hair-oil.jpg" data-cap="36 Herbs infused with 6 Natural Oils" data-reveal>
+            <img src="assets/hair-oil.jpg" alt="36 Herbs Hair Oil botanical flatlay" loading="lazy"><span>36 Herbs Oil</span>
+          </button>
+          <button class="g-item g3" type="button" data-full="assets/gold-wash.jpg" data-cap="Glutathione Gold Face Wash — 24K Glow" data-reveal>
+            <img src="assets/gold-wash.jpg" alt="Golden cleansing droplets" loading="lazy"><span>Gold Cleanse</span>
+          </button>
+          <button class="g-item g4" type="button" data-full="assets/poster.jpg" data-cap="Complete Noorify™ 5-Product Range" data-reveal>
+            <img src="assets/poster.jpg" alt="Full Noorify product lineup" loading="lazy"><span>Official Lineup</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Direct Order / Enquiry Band -->
+    <section class="sec sec-blush" id="order">
+      <div class="wrap order-grid">
+        <div data-reveal>
+          <p class="kicker">Direct Order &amp; Enquiry</p>
+          <h2>Order straight<br>on <em>WhatsApp.</em></h2>
+          <p class="lead">Questions about your hair or skin type, shade, single MRP, or combo offers? Reach Noorify directly — no complicated sign-ups.</p>
+
+          <div class="contact-card">
+            <a href="tel:+919316638373" class="cc-row">
+              <span class="cc-lbl">Phone / WhatsApp</span>
+              <strong>+91 93166 38373</strong>
+            </a>
+            <a href="mailto:noorify377@gmail.com" class="cc-row">
+              <span class="cc-lbl">Email</span>
+              <strong>noorify377@gmail.com</strong>
+            </a>
+          </div>
+        </div>
+
+        <form id="enquiryForm" class="order-form" data-reveal novalidate>
+          <h3>Quick Beauty Enquiry</h3>
+          <div class="field">
+            <label for="cName">Your Name</label>
+            <input id="cName" type="text" placeholder="e.g., Priya Sharma" required>
+          </div>
+          <div class="field">
+            <label for="cGoal">Looking For</label>
+            <select id="cGoal">
+              <option>Hair Fall &amp; Growth (Oil + Shampoo)</option>
+              <option>Brightening Skincare (Face Wash + Cream)</option>
+              <option>Flawless Matte Finish (HD Powder)</option>
+              <option>Complete 5-Piece Noorify Kit</option>
+              <option>Price List / Wholesale Enquiry</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">Skin / Hair Concern (optional)</label>
+            <textarea id="cMsg" rows="3" placeholder="Tell us briefly what you'd like to improve..."></textarea>
+          </div>
+          <p class="form-msg" id="formMsg" role="status"></p>
+          <button type="submit" class="btn-berry btn-full">Message Noorify on WhatsApp →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ Real Footer ═══ -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="f-brand">
+        <span class="f-mark">NOORIFY<sup>™</sup></span>
+        <p class="f-tag">Natural Care · Beautiful You</p>
+        <p class="f-desc">Pure, natural, luxurious haircare, skincare, and makeup crafted without parabens or harsh sulfates.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <a href="#shop">36 Herbs Hair Oil</a>
+        <a href="#shop">Organic Shampoo</a>
+        <a href="#shop">Glutathione Gold Wash</a>
+        <a href="#shop">Radiance Cream &amp; HD Powder</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#ritual">5-Step Ritual</a>
+        <a href="#ingredients">Natural Ingredients</a>
+        <a href="#range">Full Lineup</a>
+        <a href="#order">Enquiry</a>
+      </div>
+      <div>
+        <h4>Order &amp; Support</h4>
+        <a href="tel:+919316638373">+91 93166 38373</a>
+        <a href="https://wa.me/919316638373" target="_blank" rel="noopener">WhatsApp Orders</a>
+        <a href="mailto:noorify377@gmail.com">noorify377@gmail.com</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 NOORIFY™. All rights reserved.</span>
+      <span>Concept store preview by PrimeCraft Studio · Editorial imagery paired with official brand lineup.</span>
+    </div>
+  </footer>
+
+  <!-- ═══ Mobile Sticky Shop Dock ═══ -->
+  <div class="mobile-dock" id="mobileDock">
+    <a href="tel:+919316638373" class="md-icon" aria-label="Call Noorify">Call</a>
+    <button type="button" class="md-bag" id="mobileBagBtn">Bag (<span id="mobileBagCount">0</span>)</button>
+    <a href="https://wa.me/919316638373?text=Hello%20Noorify%2C%20I%20would%20like%20to%20order%20your%20products." target="_blank" rel="noopener" class="md-wa">WhatsApp</a>
+  </div>
+
+  <!-- ═══ Slide-Over Shopping Bag Drawer ═══ -->
+  <div id="bagBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="bagDrawer" class="bag-drawer" aria-label="Shopping bag" hidden>
+    <div class="bag-head">
+      <h3>Your Beauty Bag</h3>
+      <button type="button" id="bagClose" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="bag-items" id="bagItems"></div>
+    <div class="bag-foot">
+      <p class="bag-note">Tap below to send your exact order list to Noorify on WhatsApp for MRP, combo discount &amp; delivery confirmation.</p>
+      <button type="button" class="btn-berry btn-full" id="checkoutWa">Order on WhatsApp →</button>
+    </div>
+  </aside>
+
+  <!-- ═══ Product Quick-View Modal ═══ -->
+  <div id="prodModal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-media"><img id="mImg" src="" alt=""></div>
+      <div class="modal-body">
+        <span class="m-kicker" id="mKicker"></span>
+        <h3 id="mTitle"></h3>
+        <p class="m-size" id="mSize"></p>
+        <ul class="m-list" id="mList"></ul>
+        <div class="m-actions">
+          <button type="button" class="btn-berry" id="mAddBag">Add to Bag</button>
+          <a id="mWa" href="#" target="_blank" rel="noopener" class="btn-outline">Ask Price on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ Lightbox ═══ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
